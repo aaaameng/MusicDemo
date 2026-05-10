@@ -1,0 +1,221 @@
+Song detail response: {
+  "songs": [
+    {
+      "name": "城南花已开",
+      "mainTitle": null,
+      "additionalTitle": null,
+      "id": 468176711,
+      "pst": 0,
+      "t": 0,
+      "ar": [
+        {
+          "id": 1044144,
+          "name": "三亩地",
+          "tns": [],
+          "alias": []
+        }
+      ],
+      "alia": [],
+      "pop": 100,
+      "st": 0,
+      "rt": null,
+      "fee": 8,
+      "v": 429,
+      "crbt": null,
+      "cf": "",
+      "al": {
+        "id": 35310694,
+        "name": "城南花已开",
+        "picUrl": "https://p2.music.126.net/i-7ktILRPImJ0NwiH8DABg==/109951162885959979.jpg",
+        "tns": [],
+        "pic_str": "109951162885959979",
+        "pic": 109951162885959980
+      },
+      "dt": 271016,
+      "h": {
+        "br": 320001,
+        "fid": 0,
+        "size": 10842950,
+        "vd": 10068,
+        "sr": 44100
+      },
+      "m": {
+        "br": 192001,
+        "fid": 0,
+        "size": 6505787,
+        "vd": 12709,
+        "sr": 44100
+      },
+      "l": {
+        "br": 128001,
+        "fid": 0,
+        "size": 4337206,
+        "vd": 14520,
+        "sr": 44100
+      },
+      "sq": {
+        "br": 638230,
+        "fid": 0,
+        "size": 21621412,
+        "vd": 9606,
+        "sr": 44100
+      },
+      "hr": null,
+      "a": null,
+      "cd": "1",
+      "no": 1,
+      "rtUrl": null,
+      "ftype": 0,
+      "rtUrls": [],
+      "djId": 0,
+      "copyright": 0,
+      "s_id": 0,
+      "mark": 17180008640,
+      "originCoverType": 1,
+      "originSongSimpleData": null,
+      "tagPicList": null,
+      "resourceState": true,
+      "version": 395,
+      "songJumpInfo": null,
+      "entertainmentTags": null,
+      "awardTags": null,
+      "displayTags": null,
+      "artistClassics": false,
+      "markTags": [],
+      "songFeature": null,
+      "single": 0,
+      "noCopyrightRcmd": null,
+      "mv": 0,
+      "rtype": 0,
+      "rurl": null,
+      "mst": 9,
+      "cp": 0,
+      "publishTime": 1490457600000
+    }
+  ],
+  "privileges": [
+    {
+      "id": 468176711,
+      "fee": 8,
+      "payed": 0,
+      "st": 0,
+      "pl": 320000,
+      "dl": 0,
+      "sp": 7,
+      "cp": 1,
+      "subp": 1,
+      "cs": false,
+      "maxbr": 999000,
+      "fl": 320000,
+      "toast": false,
+      "flag": 2064647,
+      "preSell": false,
+      "playMaxbr": 999000,
+      "downloadMaxbr": 999000,
+      "maxBrLevel": "sky",
+      "playMaxBrLevel": "sky",
+      "downloadMaxBrLevel": "sky",
+      "plLevel": "exhigh",
+      "dlLevel": "none",
+      "flLevel": "exhigh",
+      "rscl": 10,
+      "freeTrialPrivilege": {
+        "resConsumable": false,
+        "userConsumable": false,
+        "listenType": null,
+        "cannotListenReason": null,
+        "playReason": null,
+        "freeLimitTagType": null
+      },
+      "rightSource": 0,
+      "chargeInfoList": [
+        {
+          "rate": 128000,
+          "chargeUrl": null,
+          "chargeMessage": null,
+          "chargeType": 0
+        },
+        {
+          "rate": 192000,
+          "chargeUrl": null,
+          "chargeMessage": null,
+          "chargeType": 0
+        },
+        {
+          "rate": 320000,
+          "chargeUrl": null,
+          "chargeMessage": null,
+          "chargeType": 0
+        },
+        {
+          "rate": 999000,
+          "chargeUrl": null,
+          "chargeMessage": null,
+          "chargeType": 1
+        }
+      ],
+      "code": 0,
+      "message": null,
+      "plLevels": null,
+      "dlLevels": null,
+      "ignoreCache": null,
+      "bd": null
+    }
+  ],
+  "code": 200
+}
+Song url response: {
+  "code": 200,
+  "data": [
+    {
+      "id": 468176711,
+      "url": "http://m701.music.126.net/20260428213229/338b5e51327c78d0defedc7faa71d949/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/28481696159/351a/b0dd/3cf9/b1fa238132a0f066d66b093117017019.mp3?vuutv=aLYtH/pDRUgnbd1d+jhI2TIKJxI5MbE1ELDg8XhGOgYHA1M3nrMUJxwKd8MBs6m0ZI40Yn/7g0AxvgPZDuu7mcsMjNsrexMExlDiu7uVH7gF1GlGHNBmocfkOlBX3Ud/9j8dTB3Yedejkl64PWjsY7TVQYFwSAamGwbNi+k3s5I=",
+      "br": 320001,
+      "size": 10842950,
+      "md5": "b1fa238132a0f066d66b093117017019",
+      "code": 200,
+      "expi": 1200,
+      "type": "mp3",
+      "gain": -2.9931,
+      "peak": 0.9921,
+      "closedGain": -6,
+      "closedPeak": 1,
+      "fee": 8,
+      "uf": null,
+      "payed": 0,
+      "flag": 2064647,
+      "canExtend": false,
+      "freeTrialInfo": null,
+      "level": "exhigh",
+      "encodeType": "mp3",
+      "channelLayout": null,
+      "freeTrialPrivilege": {
+        "resConsumable": false,
+        "userConsumable": false,
+        "listenType": null,
+        "cannotListenReason": null,
+        "playReason": null,
+        "freeLimitTagType": null
+      },
+      "freeTimeTrialPrivilege": {
+        "resConsumable": false,
+        "userConsumable": false,
+        "type": 0,
+        "remainTime": 0
+      },
+      "urlSource": 0,
+      "rightSource": 0,
+      "podcastCtrp": null,
+      "effectTypes": null,
+      "time": 271016,
+      "message": null,
+      "levelConfuse": null,
+      "musicId": "8169466655",
+      "accompany": null,
+      "sr": 44100,
+      "auEff": null,
+      "immerseType": null,
+      "beatType": 0
+    }
+  ]
+}

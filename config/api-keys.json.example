@@ -1,0 +1,7 @@
+{
+  "minimax": {
+    "apiKey": "",
+    "baseUrl": "https://api.minimaxi.com/anthropic",
+    "model": "minimax-m2.7"
+  }
+}
